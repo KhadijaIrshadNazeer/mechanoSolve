@@ -1,0 +1,41 @@
+# mechanoSolve – Test Cases
+
+## 1. Numerical Solver
+
+| Test ID | Test Scenario | Input | Expected Result |
+|---|---|---|---|
+| NS-01 | Valid input | Valid numerical values | Correct calculation and result |
+| NS-02 | Zero input | Zero where mathematically valid | Appropriate result |
+| NS-03 | Invalid input | Alphabetic input instead of a number | Invalid input handled appropriately |
+| NS-04 | Boundary input | Values at a valid boundary | Correct calculation |
+
+## 2. Engineering Mechanics Cheatsheet
+
+| Test ID | Test Scenario | Expected Result |
+|---|---|---|
+| CS-01 | Open cheatsheet | Topics are displayed |
+| CS-02 | Select a valid topic | Relevant formulas and information appear |
+| CS-03 | Select an invalid option | Invalid choice is handled |
+
+## 3. Unit Converter
+
+| Test ID | Test Scenario | Input | Expected Result |
+|---|---|---|---|
+| UC-01 | Valid conversion | Valid value and units | Correct converted value |
+| UC-02 | Zero value | 0 | Appropriate conversion result |
+| UC-03 | Invalid input | Alphabetic input | Invalid input handled appropriately |
+| UC-04 | Invalid menu choice | Unavailable option | Invalid choice is displayed |
+
+## 4. Main Menu
+
+| Test ID | Test Scenario | Expected Result |
+|---|---|---|
+| MM-01 | Select option 1 | Numerical Solver opens |
+| MM-02 | Select option 2 | Cheatsheet opens |
+| MM-03 | Select option 3 | Unit Converter opens |
+| MM-04 | Select option 4 | Program exits |
+| MM-05 | Enter invalid option | Invalid choice is displayed |
+
+## Testing Note
+
+These test cases describe the planned test scenarios. Actual results should be verified by running the program before submission.
